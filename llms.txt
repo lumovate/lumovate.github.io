@@ -14,7 +14,7 @@
 - [AI customer acquisition](/#services): market research, decision-maker search, multilingual outreach; compliance check and human approval before sending
 - [Delegations & high-level meetings](/#services): entrepreneur delegations with pre-arranged one-to-one meetings with customer executives, corporate and investment decision-makers, senior government officials
 - [Landing & investment](/#services): company setup in Chinese development zones or Germany, joint ventures, Chinese industrial capital and regional funds, European technology targets for Chinese groups
-- [AI for your own team](/#services): the same agents built for a client's sales and back office, on infrastructure the client controls
+- [Forward-deployed AI engineering](/#services): an engineer with industrial background puts one AI agent into daily use in one real process of an industrial SME; 4-6 week pilots, KPIs agreed upfront, on infrastructure the client controls; every action that sends, orders or commits waits for a person
 
 ## Projects
 
@@ -26,6 +26,8 @@
 - [Business-card intelligence](/#p-cards): vision model plus web verification turns trade-fair cards into a company library (1,298 companies)
 - [Network map](/#p-network): internal tool mapping the founder's WeChat and LinkedIn contacts (1,268 + 2,110) by industry, to find warm introductions; names never published
 - [Lumo](/#talk): voice and text concierge demo on this site; answers from the site's facts, runs in the browser
+- [Forward-deployed AI engineering for industrial SMEs](/#p-fde): service copilots, inspection reports and back-office agents in DE/EN/ZH; evaluation set from the client's own cases scored before and after; first external pilots now being taken
+- [Extreme Domain Robotics](/#p-edr): Guangzhou maker of underwater, confined-space and ground inspection robots, represented in Europe by Lumovate; looking for first pilot sites and partners; export compliance and data handling checked per project
 - [Agent bus](/#p-agent-bus): the company's own operations run on seven agent systems; ~3,900 tickets and ~2,200 unattended runs in the first two months
 - [AgentZero](/#p-agentzero): bare-metal x86 kernel driven by an AI agent over UDP; open source (https://github.com/WalterWood1995/AgentZero)
 - [CAX Agent](/#p-cax): agent-first design and simulation platform for robot makers on MuJoCo; prototype
