@@ -27,7 +27,7 @@
 - [Network map](/#p-network): internal tool mapping the founder's WeChat and LinkedIn contacts (1,268 + 2,110) by industry, to find warm introductions; names never published
 - [Lumo](/#talk): voice and text concierge demo on this site; answers from the site's facts, runs in the browser
 - [Forward-deployed AI engineering for industrial SMEs](/#p-fde): service copilots, inspection reports and back-office agents in DE/EN/ZH; evaluation set from the client's own cases scored before and after; first external pilots now being taken
-- [Extreme Domain Robotics](/#p-edr): Guangzhou maker of underwater, confined-space and ground inspection robots, represented in Europe by Lumovate; looking for first pilot sites and partners; export compliance and data handling checked per project
+- [Extreme Domain Robotics](/#p-edr): Guangzhou maker of underwater, confined-space and ground inspection robots, represented in markets outside China by Lumovate; field tests include a metro viaduct box girder (July 2026); looking for first pilot sites and partners; export compliance and data handling checked per project
 - [Agent bus](/#p-agent-bus): the company's own operations run on seven agent systems; ~3,900 tickets and ~2,200 unattended runs in the first two months
 - [AgentZero](/#p-agentzero): bare-metal x86 kernel driven by an AI agent over UDP; open source (https://github.com/WalterWood1995/AgentZero)
 - [CAX Agent](/#p-cax): agent-first design and simulation platform for robot makers on MuJoCo; prototype
