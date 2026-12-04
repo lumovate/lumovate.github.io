@@ -612,6 +612,18 @@ h2{font-family:var(--f-display);font-weight:720;font-stretch:110%;font-size:var(
 .card dd{margin:4px 0 0;font-size:1.02rem;overflow-wrap:anywhere}
 .copy{font:500 .72rem var(--f-mono);padding:4px 8px;border:1px solid var(--line);border-radius:3px;background:none;color:var(--muted);cursor:pointer;margin-left:8px}
 
+/* news */
+.news{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.news a{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) auto;gap:8px 48px;align-items:baseline;padding:22px clamp(16px,2.4vw,28px);
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);text-decoration:none;color:var(--ink);transition:border-color .2s}
+.news a:hover{border-color:var(--steel)}
+.news time{font:500 var(--step--1) var(--f-mono);letter-spacing:.06em;color:var(--muted)}
+.news h3{font-family:var(--f-display);font-weight:680;font-size:var(--step-1);line-height:1.2;margin:0 0 8px;text-wrap:balance}
+.news p{margin:0;color:var(--muted);max-width:66ch}
+.news .go{font:500 .85rem var(--f-mono);color:var(--steel);white-space:nowrap}
+:root[data-lang="zh"] .news h3{font-stretch:100%}
+@media (max-width:860px){.news a{grid-template-columns:minmax(0,1fr)}}
+
 .foot{border-top:1px solid var(--line);padding-block:36px calc(env(safe-area-inset-bottom,0px) + 36px);font-size:.85rem;color:var(--muted)}
 .foot .wrap{display:grid;gap:18px}
 .foot-row{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
@@ -789,6 +801,7 @@ council/plan-l.log: motion carried 9-0
       <a href="#services"><span lang="en">Services</span><span lang="de">Leistungen</span><span lang="zh">业务</span></a>
       <a href="#process"><span lang="en">How we work</span><span lang="de">Ablauf</span><span lang="zh">工作方式</span></a>
       <a href="#corridor"><span lang="en">Regions</span><span lang="de">Regionen</span><span lang="zh">区域</span></a>
+      <a href="#news"><span lang="en">News</span><span lang="de">Aktuelles</span><span lang="zh">动态</span></a>
       <a href="#contact"><span lang="en">Contact</span><span lang="de">Kontakt</span><span lang="zh">联系</span></a>
     </nav>
     <div class="hdr-tools">
@@ -1825,6 +1838,27 @@ council/plan-l.log: motion carried 9-0
         <a class="ext" href="https://www.sgeic.com" rel="noopener" target="_blank">sgeic.com ↗</a>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="sec" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label"><span lang="en">News</span><span lang="de">Aktuelles</span><span lang="zh">动态</span></p>
+      <h2><span lang="en">Notes from the field.</span><span lang="de">Notizen von unterwegs.</span><span lang="zh">一线见闻。</span></h2>
+    </div>
+    <ul class="news">
+      <li><a href="news/beijing-retail-week-2026-12.html">
+        <time datetime="2026-12-04">2026-12-04</time>
+        <div>
+          <h3><span lang="en">A week in Beijing: what German food brands can learn from China's retail shift</span><span lang="de">Eine Woche in Peking: was deutsche Lebensmittelmarken vom Wandel im chinesischen Handel lernen können</span><span lang="zh">北京一周：德国食品品牌能从中国零售变局中学到什么</span></h3>
+          <p lang="en">Hard discount has about 42% of grocery retail in Germany. In China it is around 8%. Three things we took away from a five-day working visit hosted by EIC.</p>
+          <p lang="de">Beitrag auf Englisch.</p>
+          <p lang="zh">文章为英文。</p>
+        </div>
+        <span class="go"><span lang="en">Read</span><span lang="de">Lesen</span><span lang="zh">阅读</span> →</span>
+      </a></li>
+    </ul>
   </div>
 </section>
 

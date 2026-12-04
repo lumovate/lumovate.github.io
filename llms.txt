@@ -33,6 +33,10 @@
 - [CAX Agent](/#p-cax): agent-first design and simulation platform for robot makers on MuJoCo; prototype
 - [ClearFab](/#p-clearfab): manufacturing platform operated by chat: AI CAD from drawings, FEA, thermal and topology optimisation on an own solver, process selection with step-by-step cost, open RFQ hall; closed beta, invite only (https://clearfab.lumovate.de)
 
+## News
+
+- [A week in Beijing: what German food brands can learn from China's retail shift](/news/beijing-retail-week-2026-12.html): 2026-12-04; EIC hosted German food entrepreneur Uwe Nothwang in Beijing from 1 to 5 December; three takeaways on Chinese retail; working group being set up for German food products in Chinese retail channels in 2027
+
 ## Regions
 
 - Into China: Shandong (Jinan), Shanxi (Jinzhong, Datong), Inner Mongolia (Ordos, Chifeng), Beijing, Hebei (Tangshan), Liaoning (Dalian), Yunnan (Kunming)
