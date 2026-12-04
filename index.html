@@ -614,8 +614,10 @@ h2{font-family:var(--f-display);font-weight:720;font-stretch:110%;font-size:var(
 
 /* news */
 .news{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.news a{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) auto;gap:8px 48px;align-items:baseline;padding:22px clamp(16px,2.4vw,28px);
+.news a{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) auto;align-items:start;gap:14px 48px;padding:22px clamp(16px,2.4vw,28px);
   background:var(--card);border:1px solid var(--line);border-radius:var(--radius);text-decoration:none;color:var(--ink);transition:border-color .2s}
+.news .ph{display:grid;gap:12px}
+.news .ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
 .news a:hover{border-color:var(--steel)}
 .news time{font:500 var(--step--1) var(--f-mono);letter-spacing:.06em;color:var(--muted)}
 .news h3{font-family:var(--f-display);font-weight:680;font-size:var(--step-1);line-height:1.2;margin:0 0 8px;text-wrap:balance}
@@ -1849,7 +1851,7 @@ council/plan-l.log: motion carried 9-0
     </div>
     <ul class="news">
       <li><a href="news/beijing-retail-week-2026-12.html">
-        <time datetime="2026-12-04">2026-12-04</time>
+        <div class="ph"><img src="assets/news/beijing-2026-12-store-visit.jpg" width="1600" height="1200" loading="lazy" alt=""><time datetime="2026-12-04">2026-12-04</time></div>
         <div>
           <h3><span lang="en">A week in Beijing: what German food brands can learn from China's retail shift</span><span lang="de">Eine Woche in Peking: was deutsche Lebensmittelmarken vom Wandel im chinesischen Handel lernen können</span><span lang="zh">北京一周：德国食品品牌能从中国零售变局中学到什么</span></h3>
           <p lang="en">Hard discount has about 42% of grocery retail in Germany. In China it is around 8%. Three things we took away from a five-day working visit hosted by EIC.</p>
